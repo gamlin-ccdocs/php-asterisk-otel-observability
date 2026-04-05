@@ -1,0 +1,31 @@
+{
+    "name": "vicistack/asterisk-otel-observability",
+    "description": "Asterisk Observability with OpenTelemetry and Grafana",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "asterisk",
+        "otel",
+        "observability"
+    ],
+    "homepage": "https://vicistack.com/blog/asterisk-otel-observability/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\AsteriskOtelObservability\\": "src/"
+        }
+    }
+}
